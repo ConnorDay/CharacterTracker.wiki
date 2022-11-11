@@ -1,5 +1,6 @@
 # Database Topology
-![CharacterSheet](https://user-images.githubusercontent.com/38589194/201230540-792d4185-b377-4ade-8fbc-93066c603625.png)
+![CharacterSheet](https://user-images.githubusercontent.com/38589194/201233871-9521f4bd-ffa4-42c3-ae22-94233016ca64.png)
+
 # Definitions
 ### Rulesets
 - Defines the ruleset id to be used across tables
