@@ -31,5 +31,5 @@
 ### Bios
 - Defines basic stats of a character that don't change frequently (such as Evasion, Armor, Vitality, Initiative)
 
-### Inventory {
+### Inventory
 - TODO
